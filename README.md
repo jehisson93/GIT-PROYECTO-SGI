@@ -17,7 +17,7 @@ Proyecto académico desarrollado con PHP, MySQL, JavaScript, HTML, CSS y el fram
 
 ## Requisitos
 
-- XAMPP con Apache, PHP 8.0 o superior y MySQL.
+- XAMPP con Apache, PHP 8.1 o superior y MySQL.
 - Navegador web moderno.
 - Git para consultar o ampliar el historial de versiones.
 - Conexión a internet para cargar Materialize 1.0.0 y los iconos de Google desde CDN.
